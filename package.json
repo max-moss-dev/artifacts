@@ -1,0 +1,34 @@
+{
+  "name": "artifacts",
+  "version": "1.0.0",
+  "description": "Host artifacts (dashboards, mini apps) in your GitHub and let any AI agent create and edit them over MCP",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc",
+    "test": "esbuild test/mcp.test.ts --bundle --platform=node --format=esm --outfile=.test/mcp.test.mjs --log-level=warning && node --test .test/mcp.test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/max-moss-dev/artifacts.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/max-moss-dev/artifacts/issues"
+  },
+  "homepage": "https://github.com/max-moss-dev/artifacts#readme",
+  "dependencies": {
+    "@cloudflare/workers-oauth-provider": "^1.4.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "hono": "^4.13.23",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261202.1",
+    "typescript": "^7.0.2",
+    "wrangler": "^4.171.0"
+  },
+  "private": true,
+  "type": "module"
+}
